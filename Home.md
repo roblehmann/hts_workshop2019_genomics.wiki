@@ -2,7 +2,7 @@
 
 You can find supporting material for some key topics on the genome assembly part of the workshop
 
-1. [Linux Basics and How to Access the Ibex Cluster](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/Linux-and-Ibex-Basics)
+1. [How to run the course scripts](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts)
 
 Further reading on how to use the Shell:
 * Software and Data Carpentry's excellent [Introduction to the Unix Shell](http://swcarpentry.github.io/shell-novice/)
