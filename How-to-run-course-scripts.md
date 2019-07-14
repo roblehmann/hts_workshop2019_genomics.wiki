@@ -17,7 +17,7 @@ This wiki (thanks RodenLuo for the writeup) page is intended as auxiliary guide 
     - [One more thing: download data from ibex](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#one-more-thing-download-data-from-ibex)
 
 
-## Work on IBEX
+## Work on ibex
 
 ### Basics
 First and most importantly, one needs to understand what IBEX is. This is given in the lecture before the hands-on session. I am not going to go too much deep. But the basic idea is that often times the local computer (your laptop) is not powerful enough to perform the scientific computation. One need to use much more powerful machine(s) to do that. In this case, we use ibex. 
