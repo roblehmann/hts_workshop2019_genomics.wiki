@@ -3,3 +3,12 @@
 You can find supporting material for some key topics on the genome assembly part of the workshop
 
 1. [Linux Basics and How to Access the Ibex Cluster](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/Linux-and-Ibex-Basics)
+
+Further reading on how to use the Shell:
+* Software and Data Carpentry's excellent [Introduction to the Unix Shell](http://swcarpentry.github.io/shell-novice/)
+* [Data Science at the Command Line](https://www.datascienceatthecommandline.com/) ([source code](https://github.com/jeroenjanssens/data-science-at-the-command-line))
+* [The Bash Guide](https://guide.bash.academy/)
+* [Bash Scripting Cheatsheet](https://devhints.io/bash)
+* [Advanced Bash-Scripting Guide](https://www.tldp.org/LDP/abs/html/)
+* [Awesome Shell](https://github.com/alebcay/awesome-shell)
+* [Awesome Bash](https://github.com/awesome-lists/awesome-bash)
