@@ -22,12 +22,12 @@ This wiki (thanks RodenLuo for the writeup) page is intended as auxiliary guide 
 ### Basics
 First and most importantly, one needs to understand what IBEX is. This is given in the lecture before the hands-on session. I am not going to go too much deep. But the basic idea is that often times the local computer (your laptop) is not powerful enough to perform the scientific computation. One need to use much more powerful machine(s) to do that. In this case, we use ibex. 
 
-Access to ibex, if you are on Mac, open an APP called `terminal`; if you are one Windows, download "[babun](http://babun.github.io/)" and install it and then open it (you can install any other shell application on Windows but I suggest `babun`). Then type the following on the newly opened window. I will use my user name `luod` to demonstrate, you will need to change it accordingly. Check the screenshot below. You will need to type your password (unless you did some magic work called ssh key authentication).
+Access to IBEX, if you are on Mac, open an APP called `terminal`; if you are one Windows, download "[babun](http://babun.github.io/)" and install it and then open it (you can install any other shell application on Windows but I suggest `babun`). Then type the following on the newly opened window. I will use my user name `luod` to demonstrate, you will need to change it accordingly. Check the screenshot below. You will need to type your password (unless you did some magic work called ssh key authentication).
 
 [![Image from Gyazo](https://i.gyazo.com/0697e7f7f1c323ff33e484b337fcd789.png)](https://gyazo.com/0697e7f7f1c323ff33e484b337fcd789)
 
 
-Once you see the welcome message like me, you are on ibex. Once you are on ibex, you no longer have the mouse or the nice looking graphics like your laptop. Then you need to know how to navigate yourself on ibex (find folders, files, use applications). This has been covered in the lecture before. But here is the [tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/) I used when I first learned unix/linux (you can also take a look at ibex [training page](https://www.hpc.kaust.edu.sa/ibex/training)). At least you need to go through "Tutorial One" and "Tutorial Two". You at least need to master the following commands (if not covered in the tutorial, you want to google it, when you google a command in linux, follow the word by linux, e.g. Google "pwd linux"):
+Once you see the welcome message like me, you are on ibex. Once you are on IBEX, you no longer have the mouse or the nice looking graphics like your laptop. Then you need to know how to navigate yourself on ibex (find folders, files, use applications). This has been covered in the lecture before. But here is the [tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/) I used when I first learned unix/linux (you can also take a look at ibex [training page](https://www.hpc.kaust.edu.sa/ibex/training)). At least you need to go through "Tutorial One" and "Tutorial Two". You at least need to master the following commands (if not covered in the tutorial, you want to google it, when you google a command in linux, follow the word by linux, e.g. Google "pwd linux"):
 
 ```
 ls
@@ -75,7 +75,7 @@ You only have "plain text"!
 
 #### `cat`
 
-`vi` is for editting. `cat` is for viewing. (It is actually "concatenate", but we do not go that deep.) Think as `vi` is MS Word, and `cat` is "Preview" on Mac OS or "Adobe Acrobat Reader" on Windows. 
+`vi` is for editing. `cat` is for viewing. (It is actually "concatenate", but we do not go that deep.) Think as `vi` is MS Word, and `cat` is "Preview" on Mac OS or "Adobe Acrobat Reader" on Windows. 
 
 [![Image from Gyazo](https://i.gyazo.com/e5a4ea37e8492f9ad59975abd630166b.png)](https://gyazo.com/e5a4ea37e8492f9ad59975abd630166b)
 
@@ -95,7 +95,7 @@ This is not the intended way to run the code and finish the work
 
 You **DO NOT** have to write or copy paste the code by yourself. 
 All the code is already written there. 
-You just need to change something.
+You just need to change parameters in the script and re-submit to the queue.
 
 [![Image from Gyazo](https://i.gyazo.com/86cf17040f58e1569f9f7af0bd387397.png)](https://gyazo.com/86cf17040f58e1569f9f7af0bd387397)
 
@@ -160,9 +160,7 @@ Enter `./data/` folder, and run `./README` if you have not done so. This is to d
 
 Read again the course work PDF.
 
-The RNA-seq part, DESeq2, will come soon. (If you find this useful.)
-
-### One more thing: download data from ibex
+### One more thing: download data from IBEX
 
 This is mentioned in the PDF at here.
 
