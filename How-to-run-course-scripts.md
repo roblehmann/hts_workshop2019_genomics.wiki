@@ -2,19 +2,19 @@ This wiki (thanks RodenLuo for the writeup) page is intended as auxiliary guide 
 
 # Table of contents
 
-- [Work on IBEX](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#work-on-ibex)
-    - [Basics](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#basics)
-    - [`vi` and `cat` on command line vs. desktop graphics](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#vi-and-cat-on-command-line-vs-desktop-graphics)
-        - [`vi`](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#vi)
-        - [`cat`](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#cat)
-- [For course work](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#for-course-work)
-    - [Locate where is the code](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#locate-where-is-the-code)
-    - [How to run code/script](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#how-to-run-codescript)
-    - [What is the meaning of "`sbatch <script_name>`"](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#what-is-the-meaning-of-sbatch-script_name)
-    - [What exactly need to be done in the course work?](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#what-exactly-need-to-be-done-in-the-course-work)
-        - [What exactly to be changed?](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#what-exactly-to-be-changed)
-    - [Before you go](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#before-you-go)
-    - [One more thing: download data from ibex](https://github.com/roblehmann/compBio2019/wiki/Guide-to-compBio2019-course-work#one-more-thing-download-data-from-ibex)
+- [Work on IBEX](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#work-on-ibex)
+    - [Basics](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#basics)
+    - [`vi` and `cat` on command line vs. desktop graphics](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#vi-and-cat-on-command-line-vs-desktop-graphics)
+        - [`vi`](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#vi)
+        - [`cat`](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#cat)
+- [For course work](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#for-course-work)
+    - [Locate where is the code](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#locate-where-is-the-code)
+    - [How to run code/script](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#how-to-run-codescript)
+    - [What is the meaning of "`sbatch <script_name>`"](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#what-is-the-meaning-of-sbatch-script_name)
+    - [What exactly need to be done in the course work?](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#what-exactly-need-to-be-done-in-the-course-work)
+        - [What exactly to be changed?](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#what-exactly-to-be-changed)
+    - [Before you go](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#before-you-go)
+    - [One more thing: download data from ibex](https://github.com/roblehmann/hts_workshop2019_genomics/wiki/How-to-run-course-scripts#one-more-thing-download-data-from-ibex)
 
 
 ## Work on ibex
